@@ -28,6 +28,12 @@ All recent supported releases may be downloaded from Apache mirrors:
 __[Download a release now!][HIVE_DL]__
 Old releases can be found in the [archives][HIVE_ARCHIVES].
 
+## Support Lifecycle Policy
+
+All release lines, except 4.2.x, are End of Life (EOL) and will no longer receive updates, fixes, and security patches.
+
+Once a new major, minor, patch release becomes available its predecessor is automatically EOL and users are encouraged to upgrade to the newer version.
+
 ## News
 
 ### 24 August 2026:  release 4.2.1 available
