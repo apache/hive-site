@@ -13937,6 +13937,9 @@ cookie if you prefer not to share this data with Google.&lt;/p&gt;</description>
 &lt;p&gt;All recent supported releases may be downloaded from Apache mirrors:
 &lt;strong&gt;&lt;a href="http://www.apache.org/dyn/closer.cgi/hive/"&gt;Download a release now!&lt;/a&gt;&lt;/strong&gt;
 Old releases can be found in the &lt;a href="https://archive.apache.org/dist/hive/"&gt;archives&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id="support-lifecycle-policy"&gt;Support Lifecycle Policy&lt;/h2&gt;
+&lt;p&gt;All release lines, except 4.2.x, are End of Life (EOL) and will no longer receive updates, fixes, and security patches.&lt;/p&gt;
+&lt;p&gt;Once a new major, minor, patch release becomes available its predecessor is automatically EOL and users are encouraged to upgrade to the newer version.&lt;/p&gt;
 &lt;h2 id="news"&gt;News&lt;/h2&gt;
 &lt;h3 id="24-august-2026--release-421-available"&gt;24 August 2026: release 4.2.1 available&lt;/h3&gt;
 &lt;ul&gt;
